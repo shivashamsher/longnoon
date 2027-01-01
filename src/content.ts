@@ -1,5 +1,7 @@
 /** All words on the site. Longnoon is a made-up brand; the address uses .example, which can never be a real domain. */
-export const SITE = "https://longnoon.example";
+export const SITE = process.env.NEXT_PUBLIC_SITE ?? "https://longnoon.example";
+// The folder the site is served from: "/longnoon" on GitHub Pages, nothing at the top of a domain.
+export const BASE = process.env.NEXT_PUBLIC_BASE ?? "";
 export const EMAIL = "hello@longnoon.example";
 export const LINKS = [["place", "Place"], ["dials", "Dials"], ["making", "Making"], ["materials", "Materials"], ["watch", "Sun time"], ["questions", "Questions"], ["contact", "Contact"]] as const;
 

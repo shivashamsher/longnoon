@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { DIALS } from "@/content";
+import { BASE, DIALS } from "@/content";
 import { useScene, words } from "@/lib/motion";
 import type { Show } from "@/lib/dials";
 
@@ -48,7 +48,7 @@ export function Dials() {
           {DIALS.map((d) => (
             <li key={d.id} className="dial">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/dials/${d.id}.webp`} alt="" width={960} height={720} loading="lazy" decoding="async" />
+              <img src={`${BASE}/dials/${d.id}.webp`} alt="" width={960} height={720} loading="lazy" decoding="async" />
               <h3 className="display">{d.name}</h3>
               <div><p className="lead">{d.type}</p><p>{d.text}</p><p className="muted">{d.place}</p></div>
             </li>

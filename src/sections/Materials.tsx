@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { MATERIALS } from "@/content";
+import { BASE, MATERIALS } from "@/content";
 import { ScrollTrigger, useScene } from "@/lib/motion";
 
 /** Five materials. Pointing at a name lays the material itself behind it. */
@@ -20,7 +20,7 @@ export function Materials() {
         <h2 id="materials-title" className="display" data-words>Chosen for how they age</h2>
         <ul>
           {MATERIALS.map(([name, id, text]) => (
-            <li key={id} style={{ "--grain": `url(/materials/${id}.webp)` } as React.CSSProperties}>
+            <li key={id} style={{ "--grain": `url(${BASE}/materials/${id}.webp)` } as React.CSSProperties}>
               <i aria-hidden="true" /><h3>{name}</h3><p>{text}</p>
             </li>
           ))}

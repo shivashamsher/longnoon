@@ -7,4 +7,5 @@ A showpiece website for a made-up sundial workshop: two tones, large type, and m
 - All words are in `src/content.ts`. Colours, type and layout are in `src/app/globals.css`.
 - `src/lib/sun.ts` holds the sun geometry, `src/lib/motion.ts` the scrolling scenes, `src/lib/dials.ts` the 3D dials.
 - `node scripts/stills.mjs` retakes the dial pictures; `node scripts/materials.mjs` redraws the material textures.
-- Before publishing for a real brand, change `SITE` and `EMAIL`: `.example` addresses never work.
+- `npm run publish-site`: builds the site and puts it online at https://shivashamsher.github.io/longnoon/
+- Before using this for a real brand, change `EMAIL` in `src/content.ts` (`.example` addresses never work) and the address in `scripts/publish.mjs`.
